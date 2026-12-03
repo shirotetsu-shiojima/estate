@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "seiyo_estate",
+  "version": "0.1.0",
+  "name": "Seiyo Estate",
+  "description": "範囲を選んで不動産価値を査定する",
+  "environment": "*",
+  "entrypoints": { "main": ["jp.seiyo.estate.EstateMod"] },
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.19.2", "java": ">=17", "fabric-api": "*" }
+}
